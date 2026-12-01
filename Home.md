@@ -17,7 +17,7 @@ L’application Python lit les notes d’une promotion dans un fichier CSV, calc
 - [Pull requests](https://github.com/Group6-gestion-notes/gestion-notes/pulls)
 - [Releases](https://github.com/Group6-gestion-notes/gestion-notes/releases)
 
-## Modifier le wiki
+## Modifier le wiki (Pour l'équipe)
 
 Le wiki possède son propre dépôt Git. Ses commits sont séparés de ceux du code de l’application.
 
