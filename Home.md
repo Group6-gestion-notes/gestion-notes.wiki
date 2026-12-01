@@ -1,6 +1,6 @@
 # Accueil
 
-Bienvenue dans le wiki de **gestion-notes**, le projet d’équipe du TP final Git et GitHub (Bachelor 3, KEYCE).
+Bienvenue dans le wiki de **gestion-notes**, le projet d’équipe du TP final Git et GitHub du Groupe 6.
 
 L’application Python lit les notes d’une promotion dans un fichier CSV, calcule les moyennes et les mentions, puis affiche le classement. Elle permet aussi d’exporter le résultat en CSV.
 
@@ -32,5 +32,3 @@ git add Home.md Installation.md Conventions-de-l-equipe.md Journal-des-incidents
 git commit -m "docs(wiki): mettre à jour la documentation"
 git push
 ```
-
-Avant le premier clonage, le wiki doit être activé et une première page doit être enregistrée dans l’onglet Wiki de GitHub. Ne pas y publier de données personnelles d’étudiants ni de secrets.
